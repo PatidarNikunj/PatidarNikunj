@@ -9,7 +9,7 @@
 </a>
 
 <p>
-  <a href="mailto:patelnikunjmca93@gmail.com"><img src="https://img.shields.io/badge/Hire_me-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
+  <a href="mailto:insight_viral.8p@icloud.com"><img src="https://img.shields.io/badge/Hire_me-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
   <a href="https://www.linkedin.com/in/patidarnikunj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://patidarnikunj.github.io"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://mprofile.vercel.app/services"><img src="https://img.shields.io/badge/Services-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Services" /></a>
@@ -111,6 +111,6 @@ Senior and Lead Frontend and Full Stack Engineer with **12+ years** building web
 ## 🤝 Let's build something
 
 I'm open to **Senior or Lead Frontend, Full Stack and React Native roles**, contract work and fixed-scope projects.
-Email me at **[patelnikunjmca93@gmail.com](mailto:patelnikunjmca93@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/patidarnikunj/)**.
+Email me at **[insight_viral.8p@icloud.com](mailto:insight_viral.8p@icloud.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/patidarnikunj/)**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%" alt="" />
