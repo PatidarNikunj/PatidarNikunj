@@ -11,7 +11,7 @@
 <p>
   <a href="mailto:insight_viral.8p@icloud.com"><img src="https://img.shields.io/badge/Hire_me-3FB950?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
   <a href="https://www.linkedin.com/in/patidarnikunj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://patidarnikunj.github.io"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://patidarnikunj.github.io"><img src="https://img.shields.io/badge/Portfolio-3D444D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://mprofile.vercel.app/services"><img src="https://img.shields.io/badge/Services-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Services" /></a>
 </p>
 
@@ -74,24 +74,56 @@ Senior and Lead Frontend and Full Stack Engineer with **12+ years** building web
 ## 🛠️ Toolbelt
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,redux,graphql&perline=10" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Material UI, Redux, GraphQL" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,styledcomponents,redux&perline=10" alt="React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Material UI, Styled Components, Redux" />
   <br />
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,swift,nodejs,python,fastapi,postgres,mongodb,redis&perline=10" alt="Android Studio, Kotlin, Java, Swift, Node.js, Python, FastAPI, PostgreSQL, MongoDB, Redis" />
+  <img src="https://skillicons.dev/icons?i=graphql,apollo,nodejs,express,python,fastapi,postgres,jest,sentry,figma&perline=10" alt="GraphQL, Apollo, Node.js, Express, Python, FastAPI, PostgreSQL, Jest, Sentry, Figma" />
   <br />
-  <img src="https://skillicons.dev/icons?i=sqlite,azure,githubactions,jest,vite,webpack,git,linux,vscode,figma&perline=10" alt="SQLite, Azure, GitHub Actions, Jest, Vite, Webpack, Git, Linux, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=vite,webpack,babel,git,docker,azure,vercel,kotlin,java,androidstudio&perline=10" alt="Vite, Webpack, Babel, Git, Docker, Azure, Vercel, Kotlin, Java, Android Studio" />
 </p>
 
 <p align="center">
+  <sub><b>MOBILE</b></sub><br />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook" />
-  <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/Expo-3D444D?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+</p>
+
+<p align="center">
+  <sub><b>STATE &amp; DATA</b></sub><br />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/redux--saga-999999?style=flat-square&logo=reduxsaga&logoColor=white" alt="redux-saga" />
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/Apollo_Client-311C87?style=flat-square&logo=apollographql&logoColor=white" alt="Apollo Client" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/WebSockets-3D444D?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/IndexedDB-4A5568?style=flat-square" alt="IndexedDB" />
+</p>
+
+<p align="center">
+  <sub><b>TESTING &amp; QUALITY</b></sub><br />
+  <img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white" alt="React Testing Library" />
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Checkmarx-54B848?style=flat-square&logo=checkmarx&logoColor=white" alt="Checkmarx" />
   <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" />
-  <img src="https://img.shields.io/badge/Crashlytics-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Crashlytics" />
-  <img src="https://img.shields.io/badge/OAuth2_%2F_JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="OAuth2 and JWT" />
-  <img src="https://img.shields.io/badge/WCAG_2.1-005A9C?style=flat-square&logo=w3c&logoColor=white" alt="WCAG 2.1" />
+  <img src="https://img.shields.io/badge/WCAG_2.1-005A9C?style=flat-square" alt="WCAG 2.1" />
+  <img src="https://img.shields.io/badge/OAuth2_%2F_JWT-3D444D?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="OAuth2 and JWT" />
+</p>
+
+<p align="center">
+  <sub><b>BUILD &amp; DELIVERY</b></sub><br />
+  <img src="https://img.shields.io/badge/Rsbuild-FF5B4C?style=flat-square" alt="Rsbuild" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Harness-00ADE4?style=flat-square" alt="Harness" />
+  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+</p>
+
+<p align="center">
+  <sub><b>AI-FIRST ENGINEERING</b></sub><br />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-3D444D?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
 ## 📈 GitHub activity
