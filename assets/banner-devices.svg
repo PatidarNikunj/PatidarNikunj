@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
+  <title id="t">Nikunj Patel, building web and mobile apps with React and React Native</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#112240"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4429"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <style>
+      .name{font:800 56px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#fff;letter-spacing:-1px}
+      .role{font:500 21px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#c9d1d9}
+      .tag{font:600 15px ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;fill:#61dafb}
+      .spin{transform-origin:950px 150px;animation:spin 18s linear infinite}
+      .bob{animation:bob 5s ease-in-out infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes bob{50%{transform:translateY(-8px)}}
+      @media (prefers-reduced-motion:reduce){.spin,.bob{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <text class="tag" x="70" y="96">&lt;WebAndMobile /&gt;</text>
+  <text class="name" x="68" y="160">Nikunj Patel</text>
+  <text class="role" x="70" y="198">Senior / Lead Frontend &amp; Full Stack Engineer</text>
+  <text class="role" x="70" y="230" style="fill:#7ee787;font-size:18px">12+ years · apps used by millions</text>
+  <g class="spin" fill="none" stroke="#61dafb" stroke-opacity="0.22" stroke-width="3">
+    <ellipse cx="950" cy="150" rx="150" ry="58"/>
+    <ellipse cx="950" cy="150" rx="150" ry="58" transform="rotate(60 950 150)"/>
+    <ellipse cx="950" cy="150" rx="150" ry="58" transform="rotate(120 950 150)"/>
+  </g>
+  <g class="bob">
+    <rect x="800" y="70" width="250" height="160" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="800" y="70" width="250" height="24" rx="12" fill="#21262d"/>
+    <circle cx="818" cy="82" r="4" fill="#ff5f56"/><circle cx="832" cy="82" r="4" fill="#ffbd2e"/><circle cx="846" cy="82" r="4" fill="#27c93f"/>
+    <rect x="814" y="106" width="222" height="112" rx="6" fill="url(#scr)"/>
+    <rect x="828" y="122" width="90" height="10" rx="5" fill="#3fb950"/>
+    <rect x="828" y="142" width="180" height="8" rx="4" fill="#30363d"/>
+    <rect x="828" y="158" width="150" height="8" rx="4" fill="#30363d"/>
+    <rect x="828" y="182" width="64" height="22" rx="6" fill="#238636"/>
+  </g>
+  <g class="bob" style="animation-delay:-2.5s">
+    <rect x="1040" y="96" width="92" height="170" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+    <rect x="1050" y="112" width="72" height="138" rx="8" fill="url(#scr)"/>
+    <rect x="1074" y="102" width="24" height="4" rx="2" fill="#30363d"/>
+    <circle cx="1086" cy="150" r="16" fill="none" stroke="#61dafb" stroke-width="2"/>
+    <circle cx="1086" cy="150" r="4" fill="#61dafb"/>
+    <rect x="1060" y="186" width="52" height="8" rx="4" fill="#3fb950"/>
+    <rect x="1060" y="202" width="40" height="6" rx="3" fill="#30363d"/>
+  </g>
+</svg>

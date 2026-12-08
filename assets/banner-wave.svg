@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t">
+  <title id="t">Nikunj Patel, Senior / Lead Frontend and Full Stack Engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0e4429"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.15" r="0.5">
+      <stop offset="0" stop-color="#7ee787" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7ee787" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="wave">
+      <path d="M0 0H1200V222C1080 250 980 262 860 242C720 218 620 196 480 214C340 232 220 262 0 236Z"/>
+    </clipPath>
+    <style>
+      .name{font:800 60px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#fff;letter-spacing:-1px}
+      .role{font:600 24px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#d1f5d8}
+      .stack{font:500 17px ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;fill:#aff5b4;letter-spacing:1px}
+      .float{animation:float 6s ease-in-out infinite}
+      .fade{opacity:0;animation:fade .9s ease-out forwards}
+      .d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.75s}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+      @media (prefers-reduced-motion:reduce){.float,.fade{animation:none;opacity:1}}
+    </style>
+  </defs>
+  <g clip-path="url(#wave)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <rect width="1200" height="280" fill="url(#glow)"/>
+    <g class="float" fill="none" stroke="#7ee787" stroke-opacity="0.35" stroke-width="2">
+      <circle cx="1060" cy="70" r="38"/>
+      <circle cx="1060" cy="70" r="62" stroke-opacity="0.15"/>
+      <path d="M120 60l-24 24 24 24M168 60l24 24-24 24" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path d="M0 236C220 262 340 232 480 214C620 196 720 218 860 242C980 262 1080 250 1200 222" fill="none" stroke="#3fb950" stroke-opacity="0.6" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text class="name fade d1" x="600" y="112">Nikunj Patel</text>
+    <text class="role fade d2" x="600" y="152">Senior / Lead Frontend &amp; Full Stack Engineer</text>
+    <text class="stack fade d3" x="600" y="186">React · React Native · Next.js · TypeScript</text>
+  </g>
+</svg>

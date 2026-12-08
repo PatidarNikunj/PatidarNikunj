@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0e4429,100:3fb950&height=200&section=header&text=Nikunj%20Patel&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Senior%20%2F%20Lead%20Frontend%20%26%20Full%20Stack%20Engineer&descSize=18&descAlignY=58" width="100%" alt="Nikunj Patel, Senior / Lead Frontend and Full Stack Engineer" />
+<img src="assets/banner-wave.svg" width="100%" alt="Nikunj Patel, Senior / Lead Frontend and Full Stack Engineer" />
 
 <a href="https://patidarnikunj.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3FB950&center=true&vCenter=true&width=780&lines=12%2B+years+shipping+React%2C+React+Native+%26+Next.js;eCommerce+platform+for+1.5-2M+users;Live+streaming+for+100K%2B+concurrent+users;IoT+apps+used+in+150%2B+countries;Security-first+mobile%3A+SSL+pinning%2C+OAuth2%2C+JWT;Available+now+%C2%B7+Open+to+EU+%26+UK+roles" alt="Typing animation listing career highlights" />
@@ -113,4 +113,4 @@ Senior and Lead Frontend and Full Stack Engineer with **12+ years** building web
 I'm open to **Senior or Lead Frontend, Full Stack and React Native roles**, contract work and fixed-scope projects.
 Email me at **[insight_viral.8p@icloud.com](mailto:insight_viral.8p@icloud.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/patidarnikunj/)**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:0e4429,100:0d1117&height=110&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
