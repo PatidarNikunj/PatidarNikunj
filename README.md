@@ -76,9 +76,30 @@ Senior and Lead Frontend and Full Stack Engineer with **12+ years** building web
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,styledcomponents,redux&perline=10" alt="React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Material UI, Styled Components, Redux" />
   <br />
-  <img src="https://skillicons.dev/icons?i=graphql,apollo,nodejs,express,python,fastapi,postgres,jest,sentry,figma&perline=10" alt="GraphQL, Apollo, Node.js, Express, Python, FastAPI, PostgreSQL, Jest, Sentry, Figma" />
+  <img src="https://skillicons.dev/icons?i=graphql,apollo,nodejs,express,python,fastapi,postgres,mongodb,jest,sentry&perline=10" alt="GraphQL, Apollo, Node.js, Express, Python, FastAPI, PostgreSQL, MongoDB, Jest, Sentry" />
   <br />
-  <img src="https://skillicons.dev/icons?i=vite,webpack,babel,git,docker,azure,vercel,kotlin,java,androidstudio&perline=10" alt="Vite, Webpack, Babel, Git, Docker, Azure, Vercel, Kotlin, Java, Android Studio" />
+  <img src="https://skillicons.dev/icons?i=vite,webpack,babel,git,docker,azure,vercel,figma,kotlin,java&perline=10" alt="Vite, Webpack, Babel, Git, Docker, Azure, Vercel, Figma, Kotlin, Java" />
+</p>
+
+<p align="center">
+  <sub><b>CORE</b></sub><br />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript_%28ES6%2B%29-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript (ES6+)" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-3D444D?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-3D444D?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+</p>
+
+<p align="center">
+  <sub><b>DATA &amp; APIS</b></sub><br />
+  <img src="https://img.shields.io/badge/REST_APIs-4A5568?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/IndexedDB-4A5568?style=flat-square" alt="IndexedDB" />
+  <img src="https://img.shields.io/badge/WebSockets-3D444D?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
 </p>
 
 <p align="center">
@@ -88,15 +109,16 @@ Senior and Lead Frontend and Full Stack Engineer with **12+ years** building web
 </p>
 
 <p align="center">
-  <sub><b>STATE &amp; DATA</b></sub><br />
+  <sub><b>LIBRARIES</b></sub><br />
   <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
   <img src="https://img.shields.io/badge/redux--saga-999999?style=flat-square&logo=reduxsaga&logoColor=white" alt="redux-saga" />
   <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
   <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
   <img src="https://img.shields.io/badge/Apollo_Client-311C87?style=flat-square&logo=apollographql&logoColor=white" alt="Apollo Client" />
   <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
-  <img src="https://img.shields.io/badge/WebSockets-3D444D?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/IndexedDB-4A5568?style=flat-square" alt="IndexedDB" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" />
+  <img src="https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white" alt="Styled Components" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
 <p align="center">
